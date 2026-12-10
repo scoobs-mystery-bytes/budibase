@@ -1,0 +1,28 @@
+package.json
+  s_09573abf5497d7::t_3226b81a1ad4dc 157-159
+packages/client/src/components/app/container/FlexContainer.svelte
+  s_09573abf5497d7::t_6cf558cdca05e0 1-11,43-45
+hosting/docker-compose.dev.yaml
+  s_09573abf5497d7::t_3226b81a1ad4dc 12
+packages/builder/src/components/design/settings/controls/PropertyControl.svelte
+  s_09573abf5497d7::t_b2db30abe3dcb4 1
+packages/client/src/components/app/container/FlexContainer.spec.ts
+  s_09573abf5497d7::t_b2db30abe3dcb4 1-3,5-10,14,17,19,23-25
+  s_09573abf5497d7::t_bed452d38c71f2 4,11-13,15-16,18,20-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f64ab6fa05ee8162ab282af3bcc833c96a6693cf",
+  "prompts": {},
+  "sessions": {
+    "s_09573abf5497d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25d71-75c8-73d3-9fa6-58517e8d5e30",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "scoobs-mystery-bytes <15992407+scoobs-mystery-bytes@users.noreply.github.com>"
+    }
+  }
+}
