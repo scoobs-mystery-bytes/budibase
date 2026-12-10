@@ -1,0 +1,36 @@
+packages/builder/src/components/design/settings/controls/GapControl.svelte
+  s_8ad2adcdc4d606::t_d995f941871b36 24-26,49-51,125,130,175,180
+packages/builder/src/components/design/settings/controls/GapControl.spec.ts
+  s_09573abf5497d7::t_1f0b6420a62f53 1,3-10,19-22,27-44,52,56,73-74
+  s_09573abf5497d7::t_eb0e6cc4231a5a 12,16
+  s_09573abf5497d7::t_118cd372972e32 23,60-72
+  s_09573abf5497d7::t_7c5474b00d1c58 24-26
+  s_09573abf5497d7::t_bbd319f005ba4f 45-51,53-55,57-59
+  s_09573abf5497d7::t_d0e817db654370 2,11,13-15,17-18
+packages/builder/src/components/design/settings/controls/PropertyControl.svelte
+  s_8ad2adcdc4d606::t_cf12adc0cb29f9 225-228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f68834a3d96d08fbfd62ea8cb5b3eb51c153504c",
+  "prompts": {},
+  "sessions": {
+    "s_09573abf5497d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25d71-75c8-73d3-9fa6-58517e8d5e30",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "scoobs-mystery-bytes <15992407+scoobs-mystery-bytes@users.noreply.github.com>"
+    },
+    "s_8ad2adcdc4d606": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "d6e0d85c-245d-48d7-b530-02b9b1752c6b",
+        "model": "unknown"
+      },
+      "human_author": "scoobs-mystery-bytes <15992407+scoobs-mystery-bytes@users.noreply.github.com>"
+    }
+  }
+}
