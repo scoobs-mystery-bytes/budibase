@@ -1,0 +1,21 @@
+hosting/docker-compose.dev.yaml
+  s_09573abf5497d7::t_481ceafcddf287 7,66,68,75,82-83,85-86
+package.json
+  s_09573abf5497d7::t_8c8c11d3bad285 5-7,12,14,19,24,26-27,34-35,38,40-41,51,60,75-76,98,132,135,138,145-146,149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b88928a56ae214a41ebc1e5e5f1d6306c611bbde",
+  "prompts": {},
+  "sessions": {
+    "s_09573abf5497d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25d71-75c8-73d3-9fa6-58517e8d5e30",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "scoobs-mystery-bytes <15992407+scoobs-mystery-bytes@users.noreply.github.com>"
+    }
+  }
+}
