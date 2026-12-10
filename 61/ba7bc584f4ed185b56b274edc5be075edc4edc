@@ -1,0 +1,19 @@
+packages/builder/src/components/design/settings/controls/GapControl.svelte
+  s_09573abf5497d7::t_ccdeb4afaf9ace 49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "61ba7bc584f4ed185b56b274edc5be075edc4edc",
+  "prompts": {},
+  "sessions": {
+    "s_09573abf5497d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25d71-75c8-73d3-9fa6-58517e8d5e30",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "scoobs-mystery-bytes <15992407+scoobs-mystery-bytes@users.noreply.github.com>"
+    }
+  }
+}
